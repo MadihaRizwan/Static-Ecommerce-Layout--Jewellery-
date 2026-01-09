@@ -1,0 +1,50 @@
+.subscribe {
+    width: 100%;
+    min-height: 60vh;
+    background-image: url(./assets/sub-banner\ new.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+
+/* Section Styling */
+.feedback-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+/* Image Animation */
+.feedback-img {
+    animation: float 4s ease-in-out infinite;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Card */
+.feedback-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Heading */
+.feedback-card h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+/* Button */
+.btn-submit {
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
